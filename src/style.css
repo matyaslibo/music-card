@@ -1,0 +1,120 @@
+/* translated css with trasform.tools */
+
+@import "tailwindcss";
+
+@layer base {
+  * {
+    font-family: Helvetica ,ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  }
+
+  body {
+    @apply mx-auto max-w-[920px] bg-[#161616] px-5 pt-8 pb-[60px] leading-[1.75] text-[#fff9f5] select-none;
+  }
+
+  main {
+    @apply flex flex-col gap-6;
+  }
+
+  h1 {
+    @apply m-0 text-[45px] font-bold;
+  }
+
+  input,
+  select,
+  button {
+    @apply m-[10px] w-full rounded-[5px] border-none bg-[#fff9f5] px-4 py-[13px] text-[#161616] outline-none;
+  }
+
+  button {
+    @apply font-bold;
+  }
+
+  button:hover {
+    @apply cursor-pointer bg-[#161616] text-[#ff6f61] transition-all duration-300 ease-in-out;
+  }
+
+  span,
+  p {
+    @apply m-0 px-[14px] py-0;
+  }
+
+  h3 {
+    @apply m-0 text-[1.8rem] text-[#ff6f61] font-bold;
+  }
+
+img {
+    @apply mx-auto my-[15px] block w-50 rounded-[20px];
+  }
+}
+
+@layer components {
+  .layout {
+    @apply flex items-stretch gap-6;
+  }
+
+  .card-info {
+    @apply flex flex-[1.4] flex-col items-center justify-center gap-[14px] rounded-[20px] bg-[#ff6f61] p-[26px] text-[#161616] shadow-[0px_0px_32px_rgba(0,0,0,0.6)];
+  }
+
+  .card {
+    @apply flex flex-1 flex-col justify-between gap-[10px] rounded-[20px] border border-solid border-black bg-[#161616] p-[26px] text-[#fff9f5] shadow-[0px_0px_32px_rgba(0,0,0,0.6)];
+  }
+
+  .genres {
+    @apply flex flex-wrap justify-center gap-2 px-0 py-1;
+  }
+
+  .genres label {
+    @apply cursor-pointer rounded-[30px] bg-[#fff9f5] px-[15px] py-[10px] text-center font-bold text-[#161616] select-none;
+  }
+
+  .genres label:hover {
+    @apply text-[#ff6f61] transition-all duration-300 ease-in-out;
+  }
+
+  .genres input[type="radio"] {
+    @apply hidden;
+  }
+
+  .genres label:has(input[type="radio"]:checked) {
+    @apply bg-[#161616] text-[#ff6f61] transition-all duration-300 ease-in-out;
+  }
+
+  .card-header {
+    @apply flex items-center justify-between text-[#fff9f53c];
+  }
+
+  .card-hero {
+    @apply text-center;
+  }
+
+  .card-rows {
+    @apply pb-[60px] pl-[5px] text-lg;
+  }
+
+  .platform-select {
+    @apply flex items-center justify-between gap-0;
+  }
+
+  .platform-select select {
+    @apply rounded-[5px] border-none bg-[#fff9f5] p-5 text-[#161616];
+  }
+
+  .platform-select input[type="file"]::file-selector-button {
+    @apply cursor-pointer rounded-[3px] border-none bg-[#161616] p-[6px] font-bold text-[#fff9f5];
+  }
+
+  .platform-select input[type="file"]::file-selector-button:hover {
+    @apply bg-[#ff6f61] text-[#161616] transition-all duration-300 ease-in-out;
+  }
+}
+
+@utility scrollbar-hidden {
+  &::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+::-webkit-scrollbar {
+  display: none;
+}

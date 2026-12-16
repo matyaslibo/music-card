@@ -20,5 +20,9 @@
   "homepage": "https://github.com/matyaslibo/movie_profile#readme",
   "devDependencies": {
     "typescript": "^7.0.2"
+  },
+  "dependencies": {
+    "@tailwindcss/cli": "^4.3.5",
+    "tailwindcss": "^4.3.5"
   }
 }
