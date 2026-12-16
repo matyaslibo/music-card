@@ -122,6 +122,10 @@
   ::file-selector-button {
     margin-inline-end: 4px;
   }
+
+    ::file-selector-button:hover {
+      background-color: #ff1f1f;
+  }
   ::placeholder {
     opacity: 1;
   }
@@ -171,7 +175,7 @@
 @layer utilities;
 @layer base {
   * {
-    font-family: Helvetica ,ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
   }
   body {
     margin-inline: auto;
@@ -194,8 +198,7 @@
   h1 {
     margin: 0px;
     font-size: 45px;
-    --tw-font-weight: var(--font-weight-bold);
-    font-weight: var(--font-weight-bold);
+    
   }
   input, select, button {
     margin: 10px;
@@ -242,7 +245,7 @@
     margin-inline: auto;
     margin-block: 15px;
     display: block;
-    width: calc(var(--spacing) * 50);
+    width: 200px;
     border-radius: 20px;
   }
 }
@@ -368,17 +371,6 @@
     --tw-font-weight: var(--font-weight-bold);
     font-weight: var(--font-weight-bold);
     color: #fff9f5;
-  }
-  .platform-select input[type="file"]::file-selector-button:hover {
-    background-color: #ff6f61;
-    color: #161616;
-    transition-property: all;
-    transition-timing-function: var(--tw-ease, var(--default-transition-timing-function));
-    transition-duration: var(--tw-duration, var(--default-transition-duration));
-    --tw-duration: 300ms;
-    transition-duration: 300ms;
-    --tw-ease: var(--ease-in-out);
-    transition-timing-function: var(--ease-in-out);
   }
 }
 ::-webkit-scrollbar {
