@@ -17,11 +17,36 @@ const genreInput = document.getElementById('genre-input');
 
 button?.addEventListener('click', function buttonClick(event) {
     event.preventDefault();
+
+    // ----------- song -------------
     song!.textContent = (document.getElementById('song-input') as HTMLInputElement).value;
+    if (song!.textContent === '') {
+        song!.textContent = 'Favorite Song';
+    }
+   
+   // ----------- artist -------------
     artist!.textContent = (document.getElementById('artist-input') as HTMLInputElement).value;
+    if(artist!.textContent === '') {
+        artist!.textContent = 'Favorite Artist';
+    }
+    
+    // ----------- nickname -------------
     nickname!.textContent = (document.getElementById('nickname-input') as HTMLInputElement).value;
+    if(nickname!.textContent === '') {
+        nickname!.textContent = 'Your nickname';
+    }
+
+    // ----------- album -------------
     album!.textContent = (document.getElementById('album-input') as HTMLInputElement).value;
+    if(album!.textContent === '') {
+        album!.textContent = 'Favorite Album';
+    }
+
+    // ----------- platform -------------
     platform!.textContent = (document.getElementById('platform-input') as HTMLInputElement).value;
+    if(platform!.textContent === '') {
+        platform!.textContent = 'Your platform';
+    }
 
 // ----------- img -------------
     const imageInput = document.getElementById('image-input') as HTMLInputElement | null;
