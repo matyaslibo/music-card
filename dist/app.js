@@ -6,6 +6,7 @@ const song = document.getElementById('song');
 const album = document.getElementById('album');
 const platform = document.getElementById('platform');
 const genre = document.getElementById('genre');
+const image = document.getElementById('image');
 const nicknameInput = document.getElementById('nickname-input');
 const artistInput = document.getElementById('artist-input');
 const songInput = document.getElementById('song-input');
@@ -19,4 +20,20 @@ button?.addEventListener('click', function buttonClick(event) {
     nickname.textContent = document.getElementById('nickname-input').value;
     album.textContent = document.getElementById('album-input').value;
     platform.textContent = document.getElementById('platform-input').value;
+    // ----------- img -------------
+    const imageInput = document.getElementById('image-input');
+    let currentObjectUrl = null;
+    const file = imageInput?.files?.[0];
+    if (file && image) {
+        if (currentObjectUrl) {
+            URL.revokeObjectURL(currentObjectUrl);
+        }
+        currentObjectUrl = URL.createObjectURL(file);
+        image.src = currentObjectUrl;
+    }
+    // -------------input[checked]--------------
+    const checkedGenreInput = document.querySelector('input[name="genre"]:checked');
+    if (checkedGenreInput) {
+        genre.textContent = checkedGenreInput.value;
+    }
 });

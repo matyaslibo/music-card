@@ -148,14 +148,14 @@ img {
     padding-left: 5px;
 }
 
-.platform-file {
+.platform-select {
     justify-content: space-between;
     display: flex;
     align-items: center;
     gap: 0px;
 }
 
-.platform-file select {
+.platform-select select {
     padding: 20px;
     border-radius: 5px;
     border: none;
@@ -163,7 +163,7 @@ img {
     color: #161616;
 }
 
-.platform-file input[type="file"]::file-selector-button {
+.platform-select input[type="file"]::file-selector-button {
     border: none;
     padding: 6px;
     background-color: #161616;

@@ -20,15 +20,15 @@
                 <input type="text" placeholder="Favorite album"     id="album-input" required>
 
                 <div class="genres">
-                    <label><input name="genre" type="radio" value="Pop" id="genre-input" required> Pop</label>
-                    <label><input name="genre" type="radio" value="Hip-Hop" id="genre-input"> Hip-Hop</label>
-                    <label><input name="genre" type="radio" value="Rock" id="genre-input"> Rock</label>
-                    <label><input name="genre" type="radio" value="Metal" id="genre-input"> Metal</label>
-                    <label><input name="genre" type="radio" value="EDM" id="genre-input"> EDM</label>
-                    <label><input name="genre" type="radio" value="Classical" id="genre-input"> Classical</label>
-                    <label><input name="genre" type="radio" value="Jazz" id="genre-input"> Jazz</label>
+                    <label><input name="genre" type="radio" value="Pop" required> Pop</label>
+                    <label><input name="genre" type="radio" value="Hip-Hop"> Hip-Hop</label>
+                    <label><input name="genre" type="radio" value="Rock"> Rock</label>
+                    <label><input name="genre" type="radio" value="Metal"> Metal</label>
+                    <label><input name="genre" type="radio" value="EDM"> EDM</label>
+                    <label><input name="genre" type="radio" value="Classical"> Classical</label>
+                    <label><input name="genre" type="radio" value="Jazz"> Jazz</label>
                 </div>
-                <div class="platform-file">
+                <div class="platform-select">
                     <select id="platform-input" required>
                         <option>Spotify</option>
                         <option>Apple Music</option>
@@ -37,7 +37,7 @@
                         <option>CD</option>
                         <option>Vinyl</option>
                     </select>
-                    <input type="file" accept="image/*">
+                    <input type="file" accept="image/*" id="image-input">
                 </div>
 
                 <button id="button">Create card</button>
@@ -46,12 +46,12 @@
             <div class="card">
                 <div class="card-header">
                     <span class="card-tag">Music Card</span>
-                    <span class="card-genre">Favorite Genre</span>
+                    <span class="card-genre" id="genre">Favorite Genre</span>
                 </div>
 
                 <div class="card-hero">
                     <h3 id="nickname">Your nickname</h3>
-                    <img src="./img/default.webp" alt="Default image">
+                    <img src="./img/default.webp" alt="Default image" id="image">
                     <p class="card-song">♪ <span id="song">Favorite Song</span></p>
 
                 </div>
