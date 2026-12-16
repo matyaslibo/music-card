@@ -1,4 +1,5 @@
 "use strict";
+const form = document.querySelector('.card-info');
 const button = document.getElementById('button');
 const nickname = document.getElementById('nickname');
 const artist = document.getElementById('artist');
@@ -13,7 +14,7 @@ const songInput = document.getElementById('song-input');
 const albumInput = document.getElementById('album-input');
 const platformInput = document.getElementById('platform-input');
 const genreInput = document.getElementById('genre-input');
-button?.addEventListener('click', function buttonClick(event) {
+form?.addEventListener('submit', function buttonClick(event) {
     event.preventDefault();
     // ----------- song -------------
     song.textContent = document.getElementById('song-input').value;

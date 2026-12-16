@@ -1,3 +1,4 @@
+const form = document.querySelector('.card-info') as HTMLFormElement | null;
 const button = document.getElementById('button');
 
 const nickname = document.getElementById('nickname');
@@ -15,7 +16,7 @@ const albumInput = document.getElementById('album-input');
 const platformInput = document.getElementById('platform-input');
 const genreInput = document.getElementById('genre-input');
 
-button?.addEventListener('click', function buttonClick(event) {
+form?.addEventListener('submit', function buttonClick(event) {
     event.preventDefault();
 
     // ----------- song -------------
