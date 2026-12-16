@@ -24,7 +24,6 @@ button?.addEventListener('click', function buttonClick(event) {
     platform!.textContent = (document.getElementById('platform-input') as HTMLInputElement).value;
 
 // ----------- img -------------
-
     const imageInput = document.getElementById('image-input') as HTMLInputElement | null;
     let currentObjectUrl: string | null = null;
     
@@ -37,8 +36,7 @@ button?.addEventListener('click', function buttonClick(event) {
         image.src = currentObjectUrl;
     }
 
-// -------------input[checked]--------------
-
+// ------------- genre --------------
     const checkedGenreInput = document.querySelector<HTMLInputElement>('input[name="genre"]:checked');
     if (checkedGenreInput) {
         genre!.textContent = checkedGenreInput.value;

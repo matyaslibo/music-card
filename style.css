@@ -114,6 +114,11 @@ h3 {
     user-select: none;
 }
 
+.genres label:hover {
+    transition: all 0.3s ease-in-out;
+    color: #ff6f61;
+}
+
 .genres input[type="radio"] {
     display: none;
 }
@@ -137,9 +142,13 @@ h3 {
 }
 
 img {
-    max-width: 50%;
     margin: 15px;
     border-radius: 20px;
+    width: 50%;
+}
+
+::-webkit-scrollbar {
+  display: none;
 }
 
 .card-rows {

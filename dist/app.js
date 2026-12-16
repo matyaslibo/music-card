@@ -31,7 +31,7 @@ button?.addEventListener('click', function buttonClick(event) {
         currentObjectUrl = URL.createObjectURL(file);
         image.src = currentObjectUrl;
     }
-    // -------------input[checked]--------------
+    // ------------- genre --------------
     const checkedGenreInput = document.querySelector('input[name="genre"]:checked');
     if (checkedGenreInput) {
         genre.textContent = checkedGenreInput.value;
