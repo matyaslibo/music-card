@@ -14,33 +14,33 @@
 
         <div class="layout">
             <form class="card-info">
-                <input type="text" placeholder="Nickname" required>
-                <input type="text" placeholder="Favorite artist" required>
-                <input type="text" placeholder="Favorite song" required>
-                <input type="text" placeholder="Favorite album" required>
+                <input type="text" placeholder="Nickname"           id="nickname-input" required>
+                <input type="text" placeholder="Favorite artist"    id="artist-input" required>
+                <input type="text" placeholder="Favorite song"      id="song-input" required>
+                <input type="text" placeholder="Favorite album"     id="album-input" required>
 
                 <div class="genres">
-                    <label><input name="genre" type="radio" value="Pop" required> Pop</label>
-                    <label><input name="genre" type="radio" value="Hip-Hop"> Hip-Hop</label>
-                    <label><input name="genre" type="radio" value="Rock"> Rock</label>
-                    <label><input name="genre" type="radio" value="Metal"> Metal</label>
-                    <label><input name="genre" type="radio" value="EDM"> EDM</label>
-                    <label><input name="genre" type="radio" value="Classical"> Classical</label>
-                    <label><input name="genre" type="radio" value="Jazz"> Jazz</label>
+                    <label><input name="genre" type="radio" value="Pop" id="genre-input" required> Pop</label>
+                    <label><input name="genre" type="radio" value="Hip-Hop" id="genre-input"> Hip-Hop</label>
+                    <label><input name="genre" type="radio" value="Rock" id="genre-input"> Rock</label>
+                    <label><input name="genre" type="radio" value="Metal" id="genre-input"> Metal</label>
+                    <label><input name="genre" type="radio" value="EDM" id="genre-input"> EDM</label>
+                    <label><input name="genre" type="radio" value="Classical" id="genre-input"> Classical</label>
+                    <label><input name="genre" type="radio" value="Jazz" id="genre-input"> Jazz</label>
                 </div>
- <div class="platform-file">
-                <select required>
-                    <option>Spotify</option>
-                    <option>Apple Music</option>
-                    <option>YouTube Music</option>
-                    <option>Tidal</option>
-                    <option>CD</option>
-                    <option>Vinyl</option>
-                </select>
-                <input type="file" accept="image/*" required>
- </div>
+                <div class="platform-file">
+                    <select id="platform-input" required>
+                        <option>Spotify</option>
+                        <option>Apple Music</option>
+                        <option>YouTube Music</option>
+                        <option>Tidal</option>
+                        <option>CD</option>
+                        <option>Vinyl</option>
+                    </select>
+                    <input type="file" accept="image/*">
+                </div>
 
-                <button>Create card</button>
+                <button id="button">Create card</button>
             </form>
 
             <div class="card">
@@ -50,31 +50,33 @@
                 </div>
 
                 <div class="card-hero">
-                    <img src="./img/default.jpg" alt="Default image">
-                    <h3>Your nickname</h3>
-                    <p class="card-song">♪ <span>Favorite Song</span></p>
+                    <h3 id="nickname">Your nickname</h3>
+                    <img src="./img/default.webp" alt="Default image">
+                    <p class="card-song">♪ <span id="song">Favorite Song</span></p>
+
                 </div>
 
                 <div class="card-rows">
                     <div class="card-row">
                         <span>Artist</span>
-                        <strong>Favorite Artist</strong>
+                        <strong id="artist">Favorite Artist</strong>
                     </div>
 
                     <div class="card-row">
                         <span>Album</span>
-                        <strong>Favorite Album</strong>
+                        <strong id="album">Favorite Album</strong>
                     </div>
 
                     <div class="card-row">
                         <span>Platform</span>
-                        <strong>Spotify</strong>
+                        <strong id="platform">Your platform</strong>
                     </div>
 
                 </div>
             </div>
         </div>
     </main>
+    <script src="./dist/app.js" defer></script>
 </body>
 
 </html>
